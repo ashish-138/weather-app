@@ -1,0 +1,12 @@
+name = "weather-dashboard"
+main = ".open-next/worker.js"
+compatibility_date = "2024-10-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+assets = { directory = ".open-next/assets" }
+
+[vars]
+# OPENWEATHER_API_KEY will be injected during deployment
+
+[build]
+command = "npm run build:workers"
